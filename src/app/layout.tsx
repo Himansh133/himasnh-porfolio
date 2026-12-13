@@ -9,10 +9,12 @@ import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans" });
 
+const homeTitle = `${site.siteName} | ${site.name}, Software Engineer`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | ${site.role}`,
+    default: homeTitle,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -32,16 +34,16 @@ export const metadata: Metadata = {
   authors: [{ name: site.name, url: site.social.github }],
   // The preview image is app/opengraph-image.tsx
   openGraph: {
-    title: `${site.name} | ${site.role}`,
+    title: homeTitle,
     description: site.description,
     url: site.url,
-    siteName: site.name,
+    siteName: site.siteName,
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} | ${site.role}`,
+    title: homeTitle,
     description: site.description,
   },
 };

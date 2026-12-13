@@ -48,7 +48,8 @@ export interface Achievement {
 
 export const site = {
   name: "Himanshu Kumar",
-  url: "https://himansh.tech",
+  siteName: "Himanshu Tech",
+  url: "https://www.himansh.tech",
   /** Shown under the link when the site is shared, and to search engines */
   description:
     "Software engineer building autonomous LLM agents, scalable backends and C++ tools that drive real hardware. Final year at JIIT Noida.",

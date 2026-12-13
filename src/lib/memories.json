@@ -111,7 +111,7 @@
     "id": "creep",
     "photo": "/memories/creep.jpg",
     "alt": "creep",
-    "ratio": 0.75,
+    "ratio": 0.5625,
     "track": {
       "title": "Creep",
       "artist": "Radiohead",
@@ -124,6 +124,24 @@
     "size": 128,
     "tilt": -4,
     "phone": true
+  },
+  {
+    "id": "dogs",
+    "photo": "/memories/dogs.jpg",
+    "alt": "dogs",
+    "ratio": 0.75,
+    "track": {
+      "title": "Dogs",
+      "artist": "Pink Floyd",
+      "src": "/memories/dogs.mp3"
+    },
+    "at": {
+      "x": 27.8,
+      "y": 49.7
+    },
+    "size": 144,
+    "tilt": 5,
+    "phone": false
   },
   {
     "id": "dtmf",
@@ -324,24 +342,6 @@
     "phone": false
   },
   {
-    "id": "onedance",
-    "photo": "/memories/OneDance.jpg",
-    "alt": "OneDance",
-    "ratio": 0.5625,
-    "track": {
-      "title": "One Dance",
-      "artist": "Drake feat. Wizkid & Kyla",
-      "src": "/memories/OneDance.mp3"
-    },
-    "at": {
-      "x": 17.6,
-      "y": 39
-    },
-    "size": 96,
-    "tilt": -3,
-    "phone": false
-  },
-  {
     "id": "purplerain",
     "photo": "/memories/purpleRain.jpg",
     "alt": "purpleRain",
@@ -375,24 +375,6 @@
     },
     "size": 149,
     "tilt": 3,
-    "phone": false
-  },
-  {
-    "id": "stairtoheaven",
-    "photo": "/memories/stairToHeaven.jpg",
-    "alt": "stairToHeaven",
-    "ratio": 0.75,
-    "track": {
-      "title": "Stairway to Heaven",
-      "artist": "Led Zeppelin",
-      "src": "/memories/stairToHeaven.mp3"
-    },
-    "at": {
-      "x": 27.8,
-      "y": 49.7
-    },
-    "size": 144,
-    "tilt": 5,
     "phone": false
   },
   {

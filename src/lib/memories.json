@@ -108,24 +108,6 @@
     "phone": true
   },
   {
-    "id": "creep",
-    "photo": "/memories/creep.jpeg",
-    "alt": "creep",
-    "ratio": 0.5625,
-    "track": {
-      "title": "Creep",
-      "artist": "Radiohead",
-      "src": "/memories/creep.mp3"
-    },
-    "at": {
-      "x": 6.6,
-      "y": 41.4
-    },
-    "size": 128,
-    "tilt": -4,
-    "phone": true
-  },
-  {
     "id": "dogs",
     "photo": "/memories/dogs.jpg",
     "alt": "dogs",
@@ -340,6 +322,24 @@
     "size": 146,
     "tilt": -5,
     "phone": false
+  },
+  {
+    "id": "pianoman",
+    "photo": "/memories/pianoMan.jpeg",
+    "alt": "pianoMan",
+    "ratio": 0.5625,
+    "track": {
+      "title": "Piano Man",
+      "artist": "Billy Joel",
+      "src": "/memories/pianoMan.mp3"
+    },
+    "at": {
+      "x": 6.6,
+      "y": 41.4
+    },
+    "size": 128,
+    "tilt": -4,
+    "phone": true
   },
   {
     "id": "purplerain",

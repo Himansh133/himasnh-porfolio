@@ -296,7 +296,7 @@ export function MemoryBoard() {
     const bodies: Body[] = memories.map((m) => ({
       id: m.id,
       el: scene.querySelector<HTMLElement>(`[data-memory="${m.id}"]`)!,
-      ratio: cropTop.has(m.id) ? m.ratio / 0.7 : m.ratio,
+      ratio: cropTop.has(m.id) ? m.ratio / 0.82 : m.ratio,
       tilt: m.tilt,
       size: m.size,
       shown: true,

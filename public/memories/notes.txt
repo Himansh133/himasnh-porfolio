@@ -9,7 +9,7 @@ NovRain.mp3: November Rain - Guns N' Roses @ 7:12
 Queen.mp3: Bohemian Rhapsody - Queen @ 3:03
 SweetChildOmine.mp3: Sweet Child O' Mine - Guns N' Roses @ 0:00
 allTheStars.mp3: All the Stars - Kendrick Lamar & SZA @ 0:38
-bitterSweet.mp3: Bitter Sweet Symphony - The Verve @ 0:00
+bitterSweet.mp3: Bitter Sweet Symphony - The Verve @ 0:48
 black.mp3: Black - Pearl Jam @ 4:40
 boyfriend.mp3: Boyfriend @ 0:45
 cNUMB.mp3: Comfortably Numb - Pink Floyd @ 2:00

@@ -37,9 +37,6 @@ export default function Home() {
       />
       <section className="pt-16 sm:pt-24">
         <div className="flex flex-col gap-5">
-          <h1 className="text-[19px] font-medium tracking-[-0.01em] text-[var(--foreground)]">
-            {site.siteName}
-          </h1>
           <p className="max-w-[560px] text-[17px] leading-[1.4] tracking-[-0.01em] text-[var(--foreground)] sm:text-[19px]">
             I build autonomous LLM agents, scalable backends and C++ tools that drive real
             hardware. This summer I wrote the software JV Micronics now uses to run its

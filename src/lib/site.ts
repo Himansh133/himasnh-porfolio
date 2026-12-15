@@ -64,7 +64,7 @@ export const site = {
     headline: "Bridging deterministic systems with intelligent LLM autonomy.",
     body: [
       "I engineer systems at the intersection of high-speed C++, scalable web backends, and AI agents. Currently at JIIT Noida (2027), I build developer tooling, contribute to Corsair (YC W25), and design reliable software built for scale.",
-      "As an open-source contributor to Corsair (YC W25), I build plugins and fix critical synchronization bugs across core SDK integrations with comprehensive automated tests.",
+      "I contribute to Nanocoder, Kokoro-FastAPI and Corsair (YC W25).",
       "I believe in building software that does not just look sleek, but solves hard engineering challenges with provable speed, deterministic safety floors, and resilient architecture.",
     ],
   },
@@ -108,6 +108,25 @@ export const site = {
   ],
 };
 
+export const openSource = {
+  role: "Open Source Contributor",
+  company: "Nanocoder, Kokoro-FastAPI & Corsair",
+  url: "/opensource",
+  period: "Oct – Dec 2026",
+  location: "Remote / Open Source",
+  summary: "Five merged pull requests and one open proposal across three projects.",
+  blurb: [
+    "Added support for multiple working directories in Nanocoder and fixed checkpoint restores from subfolders.",
+    "Built the Turbot Pipes plugin for Corsair (YC W25) and fixed how it syncs deletions from GitLab and Trello.",
+    "Proposed pitch-preserving speech speed controls and optional volume normalization for Kokoro-FastAPI. The pull request is open.",
+  ],
+  stack: ["TypeScript", "Python", "FFmpeg", "Git", "Jest"],
+  points: [
+    "Nanocoder (#2424, #2616, merged) — Added trusted working directories with read-only access and restored uncommitted edits in subfolder checkpoints.",
+    "Corsair (YC W25, #1828, #1893, #1892, merged) — Built the Turbot Pipes plugin with 170 API operations and fixed GitLab and Trello deletion sync.",
+    "Kokoro-FastAPI (#577, open) — Added optional pitch-preserving speech speed control and volume normalization using Python and FFmpeg.",
+  ],} satisfies Experience;
+
 export const experiences: Experience[] = [
   {
     role: "Software Engineering Intern",
@@ -130,31 +149,7 @@ export const experiences: Experience[] = [
       { label: "Antenna Measurement Software", url: "https://github.com/Himansh133" },
     ],
   },
-  {
-    role: "Open Source Contributor",
-    company: "Corsair (YC W25)",
-    badge: "15K+ Stars SDK",
-    url: "https://corsair.dev",
-    period: "Oct 2026",
-    location: "Remote / Open Source",
-    summary:
-      "Core contributor to the high-performance AI-agent integration SDK powering modern agentic workflows.",
-    blurb: [
-      "Built the Turbot Pipes plugin end to end for the agent-integration SDK: 17 API modules and 86 tests.",
-      "Also fixed delete-sync bugs in the GitLab and Trello integrations so agents stop acting on stale state.",
-    ],
-    stack: ["TypeScript", "Node.js", "Jest / Vitest", "Turbot Pipes", "GitLab API", "Trello API"],
-    points: [
-      "PR #1828: Built the Turbot Pipes plugin end-to-end featuring 17 API modules, strictly typed schemas, comprehensive documentation, and 86 unit and integration tests.",
-      "PR #1893: Resolved GitLab delete sync race condition for issues, merge requests, and projects, eliminating stale agent state across long-running pipelines; added 14 tests.",
-      "PR #1892: Fixed Trello local mirror sync to reliably prune deleted cards and boards, maintaining state consistency; added 4 regression tests.",
-    ],
-    links: [
-      { label: "PR #1828 (Turbot Pipes)", url: "https://github.com/Himansh133" },
-      { label: "PR #1893 (GitLab Sync)", url: "https://github.com/Himansh133" },
-      { label: "PR #1892 (Trello Sync)", url: "https://github.com/Himansh133" },
-    ],
-  },
+  openSource,
 ];
 
 export const projects: Project[] = [

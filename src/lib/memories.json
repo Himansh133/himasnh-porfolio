@@ -108,22 +108,22 @@
     "phone": true
   },
   {
-    "id": "dogs",
-    "photo": "/memories/dogs.jpg",
-    "alt": "dogs",
+    "id": "creep",
+    "photo": "/memories/creep.jpg",
+    "alt": "creep",
     "ratio": 0.75,
     "track": {
-      "title": "Dogs",
-      "artist": "Pink Floyd",
-      "src": "/memories/dogs.mp3"
+      "title": "Creep",
+      "artist": "Radiohead",
+      "src": "/memories/creep.mp3"
     },
     "at": {
-      "x": 27.8,
-      "y": 49.7
+      "x": 6.6,
+      "y": 41.4
     },
-    "size": 144,
-    "tilt": 5,
-    "phone": false
+    "size": 128,
+    "tilt": -4,
+    "phone": true
   },
   {
     "id": "dtmf",
@@ -324,22 +324,22 @@
     "phone": false
   },
   {
-    "id": "pianoman",
-    "photo": "/memories/pianoMan.jpeg",
-    "alt": "pianoMan",
+    "id": "onedance",
+    "photo": "/memories/OneDance.jpg",
+    "alt": "OneDance",
     "ratio": 0.5625,
     "track": {
-      "title": "Piano Man",
-      "artist": "Billy Joel",
-      "src": "/memories/pianoMan.mp3"
+      "title": "One Dance",
+      "artist": "Drake feat. Wizkid & Kyla",
+      "src": "/memories/OneDance.mp3"
     },
     "at": {
-      "x": 6.6,
-      "y": 41.4
+      "x": 17.6,
+      "y": 39
     },
-    "size": 128,
-    "tilt": -4,
-    "phone": true
+    "size": 96,
+    "tilt": -3,
+    "phone": false
   },
   {
     "id": "purplerain",
@@ -375,6 +375,24 @@
     },
     "size": 149,
     "tilt": 3,
+    "phone": false
+  },
+  {
+    "id": "stairtoheaven",
+    "photo": "/memories/stairToHeaven.jpg",
+    "alt": "stairToHeaven",
+    "ratio": 0.75,
+    "track": {
+      "title": "Stairway to Heaven",
+      "artist": "Led Zeppelin",
+      "src": "/memories/stairToHeaven.mp3"
+    },
+    "at": {
+      "x": 27.8,
+      "y": 49.7
+    },
+    "size": 144,
+    "tilt": 5,
     "phone": false
   },
   {

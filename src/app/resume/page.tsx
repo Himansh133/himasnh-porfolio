@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, openSource } from "@/lib/site";
+import { site, experiences, projects, achievements } from "@/lib/site";
 
 export const metadata = {
   title: "Resume | Himanshu Kumar",
@@ -150,18 +150,33 @@ export default function ResumePage() {
               </ul>
             </div>
 
+            {/* Corsair */}
             <div>
-              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2.5">
+              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
                 <div>
-                  <Link href={openSource.url} className="font-semibold text-[var(--foreground)] hover:underline">
-                    {openSource.role}
-                  </Link>
-                  <span className="text-[var(--muted)]"> | {openSource.company}</span>
+                  <span className="font-semibold text-[var(--foreground)]">
+                    Open Source Contributor
+                  </span>
+                  <span className="text-[var(--muted)]"> | Corsair (YC W25)</span>
                 </div>
-                <span className="shrink-0 text-xs font-mono text-[var(--muted)]">{openSource.period}</span>
+                <span className="text-xs font-mono text-[var(--muted)]">Oct 2026</span>
+              </div>
+              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between text-xs text-[var(--muted)] mt-0.5 mb-2.5">
+                <span className="text-[var(--accent)] font-mono font-semibold">
+                  Open-source AI-agent integration SDK, 15K+ GitHub stars | 3 PRs, all approved by maintainers
+                </span>
+                <span className="font-mono">TypeScript</span>
               </div>
               <ul className="space-y-2 text-xs sm:text-sm text-[var(--muted)] list-disc pl-5">
-                {openSource.points.map((line) => <li key={line}>{line}</li>)}
+                <li>
+                  <strong className="text-[var(--foreground)]">PR #1828:</strong> Built the Turbot Pipes plugin end to end: 17 API modules, typed schemas, docs, 86 tests.
+                </li>
+                <li>
+                  <strong className="text-[var(--foreground)]">PR #1893:</strong> Fixed GitLab delete sync for issues, MRs, and projects, ending stale agent data; added 14 tests.
+                </li>
+                <li>
+                  <strong className="text-[var(--foreground)]">PR #1892:</strong> Fixed Trello to remove deleted cards and boards locally, keeping state in sync; added 4 tests.
+                </li>
               </ul>
             </div>
           </div>

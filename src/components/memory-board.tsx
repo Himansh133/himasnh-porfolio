@@ -30,8 +30,6 @@ const PUSH_RADIUS = 34;
 const STEP = 1 / 60;
 const STORAGE_KEY = "memories-layout-v3";
 
-const cropTop = new Set(["comingbackto", "immigrant", "novrain", "pianoman", "time"]);
-
 type Vec = { x: number; y: number };
 type Layout = Record<string, Vec>;
 
@@ -296,7 +294,7 @@ export function MemoryBoard() {
     const bodies: Body[] = memories.map((m) => ({
       id: m.id,
       el: scene.querySelector<HTMLElement>(`[data-memory="${m.id}"]`)!,
-      ratio: cropTop.has(m.id) ? m.ratio / 0.82 : m.ratio,
+      ratio: m.ratio,
       tilt: m.tilt,
       size: m.size,
       shown: true,
@@ -1109,7 +1107,7 @@ export function MemoryBoard() {
                   draggable={false}
                   // Big enough to stay sharp when the photo is enlarged on the player
                   sizes="360px"
-                  className={`pointer-events-none object-cover${cropTop.has(m.id) ? " object-bottom" : ""}`}
+                  className="pointer-events-none object-cover"
                 />
               </span>
             </ViewTransition>

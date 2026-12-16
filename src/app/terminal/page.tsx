@@ -74,7 +74,7 @@ export default function TerminalPage() {
               Specializing in C++17 test automation, autonomous LLM agent pipelines, and high-performance backend APIs.
             </p>
             <p className="text-[#AFAEA2]">
-              Automated antenna tests at JV Micronics. Open Source Contributor to Nanocoder, Kokoro-FastAPI and Corsair (YC W25).
+              Shipped production RF instrumentation tool at JV Micronics (automated antenna test runs) and approved PRs to Corsair (YC W25) SDK.
             </p>
           </div>
         );
@@ -131,10 +131,10 @@ export default function TerminalPage() {
             </div>
             <div>
               <p className="text-[var(--accent)] font-semibold">
-                Open Source Contributor (Oct – Dec 2026)
+                Open Source Contributor @ Corsair (YC W25) (Oct 2026)
               </p>
               <p className="text-[#AFAEA2]">
-                Merged: Nanocoder #2616, #2424 and Corsair #1828, #1893, #1892. Open: Kokoro-FastAPI #577.
+                15K+ Stars SDK • PR #1828 (Turbot Pipes), PR #1893 (GitLab sync), PR #1892 (Trello sync) with 100+ tests.
               </p>
             </div>
           </div>

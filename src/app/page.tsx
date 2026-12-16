@@ -40,11 +40,8 @@ export default function Home() {
           <p className="max-w-[560px] text-[17px] leading-[1.4] tracking-[-0.01em] text-[var(--foreground)] sm:text-[19px]">
             I build autonomous LLM agents, scalable backends and C++ tools that drive real
             hardware. This summer I wrote the software JV Micronics now uses to run its
-            antenna tests. I’m an{" "}
-            <Link href="/opensource" className="underline underline-offset-4 hover:text-[var(--accent)]">
-              open source contributor
-            </Link>{" "}
-            to Nanocoder, Kokoro-FastAPI and Corsair (YC W25). I’m in my final year at JIIT Noida.
+            antenna tests. I also contribute to Corsair (YC W25), and I&apos;m in my final
+            year at JIIT Noida.
           </p>
           <p className="max-w-[520px] text-[var(--muted)]">
             I like systems that are fast and can&apos;t lie to you.{" "}

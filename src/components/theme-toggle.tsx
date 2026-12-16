@@ -1,20 +1,9 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
 import { useTheme } from "./theme-provider";
 
 export function ThemeToggle({ className = "" }: { className?: string }) {
   const { theme, toggleTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) {
-    return <div className={`h-8 w-8 ${className}`} />;
-  }
-
   const isDark = theme === "dark";
 
   return (

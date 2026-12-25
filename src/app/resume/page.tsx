@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, openSource } from "@/lib/site";
+import { site, openSource, oriServe } from "@/lib/site";
 
 export const metadata = {
   title: "Resume | Himanshu Kumar",
@@ -118,6 +118,17 @@ export default function ResumePage() {
           </h3>
 
           <div className="space-y-6">
+            <div>
+              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                <div>
+                  <span className="font-semibold text-[var(--foreground)]">{oriServe.role}</span>
+                  <span className="text-[var(--muted)]"> | {oriServe.company}</span>
+                </div>
+                <span className="text-xs font-mono text-[var(--muted)]">{oriServe.period}</span>
+              </div>
+              <p className="mt-1 text-xs sm:text-sm text-[var(--muted)]">{oriServe.summary}</p>
+            </div>
+
             {/* JV Micronics */}
             <div>
               <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">

@@ -606,6 +606,30 @@ html[data-portal="close"] main > :not(.memory-scene) {
   }
 }
 
+/* Keep contacts in the margins only on pages with a narrow content column. */
+@media (min-width: 1100px) {
+  main:has(> .container-narrow) + footer .footer-email {
+    position: fixed;
+    left: calc(50% - 500px);
+    bottom: 2rem;
+  }
+
+  main:has(> .container-narrow) + footer .footer-email a {
+    min-height: 0;
+  }
+
+  main:has(> .container-narrow) + footer .footer-socials {
+    position: fixed;
+    right: calc(50% - 520px);
+    top: 30%;
+  }
+
+  main:has(> .container-narrow) + footer .footer-socials a {
+    width: 24px;
+    height: 24px;
+  }
+}
+
 /* Soft entrance for list sections */
 @keyframes rise {
   from {

@@ -22,7 +22,7 @@ function Identity() {
         <span className="block text-[14px] font-medium text-[var(--foreground)]">
           {site.name}
         </span>
-        <span className="block text-[var(--muted-light)]">Software Engineer</span>
+        <span className="block text-[13px] text-[var(--muted-light)]">Software Engineer</span>
       </span>
     </>
   );

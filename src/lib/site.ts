@@ -48,12 +48,11 @@ export interface Achievement {
 
 export const site = {
   name: "Himanshu Kumar",
-  siteName: "Himanshu Tech",
   url: "https://www.himansh.tech",
   /** Shown under the link when the site is shared, and to search engines */
   description:
-    "Software engineer building autonomous LLM agents, scalable backends and C++ tools that drive real hardware. Final year at JIIT Noida.",
-  role: "Software Engineer & Systems Builder",
+    "AI Engineer Intern at OriServe and final-year student at JIIT Noida. I build backend systems, contribute to open source and write C++ software for hardware testing.",
+  role: "Software Engineer",
   college: "Jaypee Institute of Information Technology (JIIT)",
   degree: "B.Tech in Electronics and Communication Engineering (ECE-CS), 2023 - 2027",
   location: "Noida, India",
@@ -114,20 +113,32 @@ export const openSource = {
   url: "/opensource",
   period: "Oct – Dec 2026",
   location: "Remote / Open Source",
-  summary: "Five merged pull requests and one open proposal across three projects.",
-  blurb: [
-    "Added support for multiple working directories in Nanocoder and fixed checkpoint restores from subfolders.",
-    "Built the Turbot Pipes plugin for Corsair (YC W25) and fixed how it syncs deletions from GitLab and Trello.",
-    "Proposed pitch-preserving speech speed controls and optional volume normalization for Kokoro-FastAPI. The pull request is open.",
-  ],
+  title: "Open Source Contribution",
+  summary: "Merged pull requests for developer tools, API integrations and data sync fixes.",
   stack: ["TypeScript", "Python", "FFmpeg", "Git", "Jest"],
   points: [
     "Nanocoder (#2424, #2616, merged) — Added trusted working directories with read-only access and restored uncommitted edits in subfolder checkpoints.",
     "Corsair (YC W25, #1828, #1893, #1892, merged) — Built the Turbot Pipes plugin with 170 API operations and fixed GitLab and Trello deletion sync.",
     "Kokoro-FastAPI (#577, open) — Added optional pitch-preserving speech speed control and volume normalization using Python and FFmpeg.",
-  ],} satisfies Experience;
+  ],
+};
+
+export const oriServe: Experience = {
+  role: "AI Engineer Intern",
+  company: "OriServe",
+  period: "Present",
+  location: "",
+  summary: "OriServe builds AI voice agents for customer calls.",
+  blurb: [
+    "OriServe’s voice agents handle inbound and outbound customer calls.",
+    "The real-time pipeline combines speech recognition, LLM inference and speech synthesis, using voice activity detection to track when callers speak.",
+  ],
+  stack: [],
+  points: [],
+};
 
 export const experiences: Experience[] = [
+  oriServe,
   {
     role: "Software Engineering Intern",
     company: "JV Micronics",
@@ -136,8 +147,7 @@ export const experiences: Experience[] = [
     summary:
       "Engineered automated RF test software and high-throughput instrument control for microwave & antenna testing.",
     blurb: [
-      "Built a Windows desktop tool in C++17 and Qt6 that drives a Keysight FieldFox VNA over SCPI, replacing manual antenna test runs.",
-      "It drives the analyzer and the positioners through a full antenna sweep on its own, then writes the report.",
+      "Built a C++17 and Qt6 app that controls a Keysight FieldFox VNA over SCPI to automate antenna sweeps and generate test reports.",
     ],
     stack: ["C++17", "Qt6", "SCPI", "GPIB", "USB VISA", "Keysight FieldFox"],
     points: [
@@ -149,36 +159,9 @@ export const experiences: Experience[] = [
       { label: "Antenna Measurement Software", url: "https://github.com/Himansh133" },
     ],
   },
-  openSource,
 ];
 
 export const projects: Project[] = [
-  {
-    slug: "repopilot",
-    title: "RepoPilot",
-    year: "2026",
-    eyebrow: "GitHub issue-to-patch agent",
-    category: "ai",
-    summary:
-      "An AI agent that investigates a GitHub issue, proposes a minimal patch, and checks it with tests in Docker. A draft pull request needs your approval.",
-    description:
-      "A convincing explanation is easy to generate; a working fix needs evidence. I built RepoPilot to make that distinction visible. Give it a local repository or GitHub URL and an issue, then inspect its investigation, plan, diff, and test results in a CLI or React dashboard. The goal is to make routine issue work easier to review, with a record of what actually ran.",
-    challenge:
-      "An agent can sound confident while changing the wrong code, weakening tests, or spending too long investigating. Letting it run arbitrary commands or publish changes also gives a small task a much larger reach. RepoPilot needed bounded execution, an untouched original checkout, and a clear distinction between a proposed fix and a verified result.",
-    solution:
-      "A Python state machine coordinates investigation, planning, patch validation, sandbox tests, and up to two repair attempts. The CLI and FastAPI service share the same workflow; a React dashboard exposes the timeline, diff, and before-and-after tests. The model can search, read files, and propose a patch, while the backend owns command execution. Work happens in a temporary clone, and fixed test profiles run in resource-limited Docker containers without network access. SQLite stores runs, events, usage, and approvals. Only an explicit approval allows the GitHub API to create a draft PR.",
-    outcome:
-      "RepoPilot helps maintainers assess a suggested fix without reconstructing the agent's work. Reports distinguish passed, failed, inconclusive, and aborted runs, alongside token usage, cost, and unresolved items. The repository documents two approved draft PRs on a demo project. Its bundled synthetic benchmark demonstrates the workflow, but does not establish performance on large, real-world repositories.",
-    metrics: [
-      "Baseline and post-patch tests in isolated Docker containers",
-      "At most two repair attempts, with run and spending limits",
-      "Reviewable diff and explicit approval before a draft PR",
-    ],
-    stack: ["Python", "FastAPI", "React", "TypeScript", "SQLite", "Docker", "GitHub API", "OpenAI-compatible APIs"],
-    githubUrl: "https://github.com/Himansh133/repoPR",
-    liveUrl: "https://repoPilot.himansh.tech",
-    featured: true,
-  },
   {
     slug: "yourhealth",
     title: "YourHealth",
@@ -206,6 +189,32 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "repopilot",
+    title: "RepoPilot",
+    year: "2026",
+    eyebrow: "GitHub issue-to-patch agent",
+    category: "ai",
+    summary:
+      "An AI agent that investigates a GitHub issue, proposes a minimal patch, and checks it with tests in Docker. A draft pull request needs your approval.",
+    description:
+      "A convincing explanation is easy to generate; a working fix needs evidence. I built RepoPilot to make that distinction visible. Give it a local repository or GitHub URL and an issue, then inspect its investigation, plan, diff, and test results in a CLI or React dashboard. The goal is to make routine issue work easier to review, with a record of what actually ran.",
+    challenge:
+      "An agent can sound confident while changing the wrong code, weakening tests, or spending too long investigating. Letting it run arbitrary commands or publish changes also gives a small task a much larger reach. RepoPilot needed bounded execution, an untouched original checkout, and a clear distinction between a proposed fix and a verified result.",
+    solution:
+      "A Python state machine coordinates investigation, planning, patch validation, sandbox tests, and up to two repair attempts. The CLI and FastAPI service share the same workflow; a React dashboard exposes the timeline, diff, and before-and-after tests. The model can search, read files, and propose a patch, while the backend owns command execution. Work happens in a temporary clone, and fixed test profiles run in resource-limited Docker containers without network access. SQLite stores runs, events, usage, and approvals. Only an explicit approval allows the GitHub API to create a draft PR.",
+    outcome:
+      "RepoPilot helps maintainers assess a suggested fix without reconstructing the agent's work. Reports distinguish passed, failed, inconclusive, and aborted runs, alongside token usage, cost, and unresolved items. The repository documents two approved draft PRs on a demo project. Its bundled synthetic benchmark demonstrates the workflow, but does not establish performance on large, real-world repositories.",
+    metrics: [
+      "Baseline and post-patch tests in isolated Docker containers",
+      "At most two repair attempts, with run and spending limits",
+      "Reviewable diff and explicit approval before a draft PR",
+    ],
+    stack: ["Python", "FastAPI", "React", "TypeScript", "SQLite", "Docker", "GitHub API", "OpenAI-compatible APIs"],
+    githubUrl: "https://github.com/Himansh133/repoPR",
+    liveUrl: "https://repoPilot.himansh.tech",
+    featured: true,
+  },
+  {
     slug: "revenue-rescue-agent",
     title: "Revenue Rescue Agent",
     year: "2026",
@@ -228,7 +237,7 @@ export const projects: Project[] = [
     ],
     stack: ["Python", "FastAPI", "Gemini API", "PostgreSQL", "Razorpay API", "Docker"],
     githubUrl: "https://github.com/Himansh133/razorpay--revenue-rescue",
-    liveUrl: "https://revenue-rescue-agent.himansh.tech",
+    liveUrl: "https://revenue.himansh.tech/",
     featured: true,
   },
   {

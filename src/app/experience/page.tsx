@@ -4,7 +4,7 @@ import { ExperienceSection } from "@/components/experience-section";
 export const metadata = {
   title: "Engineering Experience | Himanshu Kumar",
   description:
-    "Himanshu Kumar’s work at JV Micronics and open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
+    "Himanshu Kumar’s AI engineering internship at OriServe, work at JV Micronics and open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
 };
 
 export default function ExperiencePage() {

@@ -9,7 +9,7 @@ import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans" });
 
-const homeTitle = `${site.siteName} | ${site.name}, Software Engineer`;
+const homeTitle = `${site.name}, ${site.role}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: homeTitle,
     description: site.description,
     url: site.url,
-    siteName: site.siteName,
+    siteName: site.name,
     type: "website",
     locale: "en_US",
   },

@@ -1,8 +1,10 @@
 import Link from "next/link";
+import { OpenSourceSummary } from "@/components/experience-section";
+import { openSource } from "@/lib/site";
 import { ExternalArrow } from "@/components/external-arrow";
 
 export const metadata = {
-  title: "Open source",
+  title: openSource.title,
   description: "Himanshu Kumar’s open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
 };
 
@@ -20,7 +22,6 @@ interface Contribution {
   date: string;
   status: "Merged" | "Open";
   summary: string;
-  stack: string[];
 }
 
 const contributions: Contribution[] = [
@@ -30,8 +31,7 @@ const contributions: Contribution[] = [
     title: "Restore edits from subfolder checkpoints",
     date: "Dec 2026",
     status: "Merged",
-    summary: "Fixed checkpoints that missed uncommitted edits when Nanocoder started in a subfolder. The fix also covers staged files before the first Git commit.",
-    stack: ["TypeScript", "Git"],
+    summary: "Restored uncommitted edits and staged files, even before the first commit.",
   },
   {
     project: "Nanocoder",
@@ -39,8 +39,7 @@ const contributions: Contribution[] = [
     title: "Work across multiple directories",
     date: "Nov 2026",
     status: "Merged",
-    summary: "Added trusted working directories with optional read-only access. Tools, search and file completion can now use those folders without changing the project root.",
-    stack: ["TypeScript", "CLI"],
+    summary: "Added trusted folders with optional read-only access for tools and search.",
   },
   {
     project: "Corsair",
@@ -48,8 +47,7 @@ const contributions: Contribution[] = [
     title: "Sync GitLab deletions",
     date: "Nov 2026",
     status: "Merged",
-    summary: "Fixed a bug that left stale records in Corsair after users deleted issues, merge requests or projects in GitLab.",
-    stack: ["TypeScript", "GitLab API", "Jest"],
+    summary: "Removed stale records when users deleted GitLab issues, merge requests or projects.",
   },
   {
     project: "Corsair",
@@ -57,8 +55,7 @@ const contributions: Contribution[] = [
     title: "Remove deleted Trello cards and boards",
     date: "Nov 2026",
     status: "Merged",
-    summary: "Updated Corsair to remove local records when users delete Trello cards or boards. Previously, it marked them as archived.",
-    stack: ["TypeScript", "Trello API", "Jest"],
+    summary: "Fixed a sync bug that treated deleted Trello cards and boards as archived.",
   },
   {
     project: "Corsair",
@@ -67,8 +64,7 @@ const contributions: Contribution[] = [
     title: "Turbot Pipes plugin",
     date: "Nov 2026",
     status: "Merged",
-    summary: "Proposed and built a plugin covering 170 Turbot Pipes API operations across 16 resource groups, with local database schemas, error handling and tests.",
-    stack: ["TypeScript", "Jest", "REST"],
+    summary: "Implemented 170 API operations across 16 resource groups.",
   },
   {
     project: "Kokoro-FastAPI",
@@ -76,8 +72,7 @@ const contributions: Contribution[] = [
     title: "Adjust speech speed while preserving pitch",
     date: "Oct 2026",
     status: "Open",
-    summary: "Proposed a continuous FFmpeg filter that adjusts speech tempo across audio chunks while keeping pauses and word timestamps in sync. Added optional volume normalization for quieter voices.",
-    stack: ["Python", "FastAPI", "FFmpeg"],
+    summary: "Proposed FFmpeg speed controls that preserve pitch and timing, with optional volume normalization.",
   },
 ];
 
@@ -90,12 +85,11 @@ export default function OpenSourcePage() {
       >
         ← home
       </Link>
-      <h1 className="mt-8 text-[19px] font-medium tracking-[-0.01em] text-[var(--foreground)]">Open source</h1>
-      <p className="mt-2 mb-10 text-[var(--muted)]">
-        I’m an open source contributor to Nanocoder, Kokoro-FastAPI and Corsair (YC W25).
-      </p>
+      <div className="mt-8">
+        <OpenSourceSummary detail />
+      </div>
 
-      <div className="flex flex-col gap-10">
+      <div className="mt-10 flex flex-col gap-8">
         {contributions.map((pr) => (
           <article key={pr.project + pr.number}>
             <div className="flex items-baseline justify-between gap-4">
@@ -122,7 +116,6 @@ export default function OpenSourcePage() {
               )}
             </p>
             <p className="mt-2.5 text-[var(--muted)]">{pr.summary}</p>
-            <p className="mt-3 text-[13px] text-[var(--muted-light)]">{pr.stack.join(" · ")}</p>
           </article>
         ))}
       </div>

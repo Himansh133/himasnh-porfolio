@@ -17,7 +17,7 @@ import {
   readPeek,
   RETURN_KEY,
 } from "@/lib/memories";
-import { site } from "@/lib/site";
+import { ProfileIdentity } from "./profile-identity";
 
 // Photos settle into place with a little overshoot
 const STIFFNESS = 170;
@@ -1050,23 +1050,7 @@ export function MemoryBoard() {
             default="none"
           >
             <span className="flex items-center gap-3">
-              <span className="relative block size-10 shrink-0 overflow-hidden rounded-full bg-[var(--tag-bg)]">
-                <Image
-                  src="/himanshu.jpg"
-                  alt=""
-                  fill
-                  sizes="40px"
-                  className="object-cover object-[center_20%]"
-                />
-              </span>
-              <span className="leading-tight whitespace-nowrap">
-                <span className="block text-[14px] font-medium text-[var(--foreground)]">
-                  {site.name}
-                </span>
-                <span className="block text-[var(--muted-light)]">
-                  Software Engineer
-                </span>
-              </span>
+              <ProfileIdentity />
             </span>
           </ViewTransition>
         </Link>

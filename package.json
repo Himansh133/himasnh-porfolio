@@ -8,10 +8,13 @@
     "build": "node scripts/memories.mjs && next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --test"
+    "test": "node --test",
+    "playground": "next dev --hostname 127.0.0.1 --port 3001"
   },
   "dependencies": {
+    "@fontsource/caveat": "^6.0.0",
     "@vercel/analytics": "^2.0.1",
+    "matter-js": "^0.20.0",
     "next": "16.4.5",
     "react": "19.3.0",
     "react-activity-calendar": "^3.2.1",
@@ -20,6 +23,7 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",
+    "@types/matter-js": "^0.20.2",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

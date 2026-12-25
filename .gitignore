@@ -55,3 +55,6 @@ src/data/*-exact-days.json
 
 # Local launch video production files
 /brag-output/
+
+# Local playground visitor data
+/.playground/

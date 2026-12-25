@@ -59,6 +59,7 @@ export default function TerminalPage() {
               <div><span className="text-[var(--accent)] font-mono">contact</span> : Email &amp; phone</div>
               <div><span className="text-[var(--accent)] font-mono">resume</span> : Download resume PDF</div>
               <div><span className="text-[var(--accent)] font-mono">clear</span> : Clear screen</div>
+              <div><span className="text-[var(--accent)] font-mono">playground</span> : Open playground</div>
               <div><span className="text-[var(--accent)] font-mono">exit</span> : Back to portfolio</div>
             </div>
           </div>
@@ -172,6 +173,10 @@ export default function TerminalPage() {
         response = <p className="text-[var(--accent)]">Starting resume download...</p>;
         break;
       }
+
+      case "playground":
+        window.location.assign("/playground");
+        return;
 
       case "exit":
         window.location.href = "/";

@@ -9,6 +9,7 @@ const socials = [
 ];
 
 const pages = [
+  { label: "Playground", href: "/playground" },
   { label: "Projects", href: "/projects" },
   { label: "Open source", href: "/opensource" },
   { label: "Activity", href: "/activity" },

@@ -6,11 +6,14 @@ import { PrismCanvas } from "@/components/prism-canvas";
 import { ProjectList } from "@/components/projects-section";
 import { projects, site } from "@/lib/site";
 
-export const metadata = pageMetadata(
-  "/",
-  `${site.name}, ${site.role}`,
-  "Himanshu Kumar’s software engineering portfolio at himansh.tech. AI Engineer Intern at OriServe building LLM agents, backend systems and C++ tools.",
-);
+export const metadata = {
+  ...pageMetadata(
+    "/",
+    `${site.name}, ${site.role}`,
+    "Himanshu Kumar’s software engineering portfolio at himansh.tech. AI Engineer Intern at OriServe building LLM agents, backend systems and C++ tools.",
+  ),
+  verification: { google: "-5Af_f-VenzMtxKWg5aeeE244lqtKk6HB3V1mHSPCZ8" },
+};
 
 const person = {
   "@type": "Person",

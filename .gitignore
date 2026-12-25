@@ -52,3 +52,6 @@ src/data/*-exact-days.json
 
 # trimmed full songs, kept to re-cut clips (scripts/trim-songs.mjs)
 /.memories-originals/
+
+# Local launch video production files
+/brag-output/

@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { site, openSource, oriServe } from "@/lib/site";
 
-export const metadata = {
-  title: "Resume | Himanshu Kumar",
-  description:
-    "Official resume of Himanshu Kumar - Software Engineer building LLM agents, backend APIs, and C++ automation.",
-};
+export const metadata = pageMetadata(
+  "/resume",
+  "Resume",
+  "Official resume of Himanshu Kumar - Software Engineer building LLM agents, backend APIs, and C++ automation.",
+);
 
 export default function ResumePage() {
   return (

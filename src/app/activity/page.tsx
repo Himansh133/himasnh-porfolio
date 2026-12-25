@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { CodingActivitySection } from "@/components/coding-activity-section";
 
-export const metadata = {
-  title: "Coding Activity & Heatmaps | Himanshu Kumar",
-  description:
-    "Live-verified contribution heatmaps and consistency metrics across GitHub, LeetCode, and Codeforces for Himanshu Kumar.",
-};
+export const metadata = pageMetadata(
+  "/activity",
+  "Coding Activity & Heatmaps",
+  "Live-verified contribution heatmaps and consistency metrics across GitHub, LeetCode, and Codeforces for Himanshu Kumar.",
+);
 
 export default function ActivityPage() {
   return (

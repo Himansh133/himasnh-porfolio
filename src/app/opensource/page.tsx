@@ -1,12 +1,14 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { OpenSourceSummary } from "@/components/experience-section";
 import { openSource } from "@/lib/site";
 import { ExternalArrow } from "@/components/external-arrow";
 
-export const metadata = {
-  title: openSource.title,
-  description: "Himanshu Kumar’s open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
-};
+export const metadata = pageMetadata(
+  "/opensource",
+  openSource.title,
+  "Himanshu Kumar’s open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
+);
 
 const repos = {
   Nanocoder: "https://github.com/Nano-Collective/nanocoder",

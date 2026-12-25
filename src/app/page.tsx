@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ExperienceSection } from "@/components/experience-section";
 import { CodingActivitySection } from "@/components/coding-activity-section";
@@ -5,21 +6,42 @@ import { PrismCanvas } from "@/components/prism-canvas";
 import { ProjectList } from "@/components/projects-section";
 import { projects, site } from "@/lib/site";
 
-export const metadata = {
-  alternates: { canonical: site.url },
+export const metadata = pageMetadata(
+  "/",
+  `${site.name}, ${site.role}`,
+  "Himanshu Kumar’s software engineering portfolio at himansh.tech. AI Engineer Intern at OriServe building LLM agents, backend systems and C++ tools.",
+);
+
+const person = {
+  "@type": "Person",
+  "@id": `${site.url}/#person`,
+  name: site.name,
+  url: site.url,
+  jobTitle: site.role,
+  image: `${site.url}/himanshu.jpg`,
+  sameAs: [site.social.github, site.social.linkedin, site.social.x],
 };
 
 const website = {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: site.name,
-  alternateName: "himansh.tech",
-  url: site.url,
-  author: {
-    "@type": "Person",
-    name: site.name,
-    sameAs: [site.social.github, site.social.linkedin],
-  },
+  "@graph": [
+    person,
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      name: site.name,
+      alternateName: "himansh.tech",
+      url: site.url,
+      author: { "@id": person["@id"] },
+    },
+    {
+      "@type": "ProfilePage",
+      url: site.url,
+      name: site.name,
+      mainEntity: { "@id": person["@id"] },
+      isPartOf: { "@id": `${site.url}/#website` },
+    },
+  ],
 };
 
 function Label({ children }: { children: React.ReactNode }) {
@@ -70,12 +92,12 @@ export default function Home() {
       </div>
 
       <div className="mt-16 sm:mt-20">
-        <Label>work</Label>
+        <Label><Link href="/experience" className="hover:underline">work</Link></Label>
         <ExperienceSection />
       </div>
 
       <div className="mt-16 sm:mt-20">
-        <Label>activity</Label>
+        <Label><Link href="/activity" className="hover:underline">activity</Link></Label>
         <CodingActivitySection />
       </div>
     </div>

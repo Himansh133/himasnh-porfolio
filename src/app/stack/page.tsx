@@ -1,10 +1,12 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { SkillsSection } from "@/components/skills-section";
 
-export const metadata = {
-  title: "Stack",
-  description: "The languages, frameworks and tools Himanshu Kumar builds with.",
-};
+export const metadata = pageMetadata(
+  "/stack",
+  "Stack",
+  "The languages, frameworks and tools Himanshu Kumar builds with.",
+);
 
 export default function StackPage() {
   return (

@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ExperienceSection } from "@/components/experience-section";
 
-export const metadata = {
-  title: "Engineering Experience | Himanshu Kumar",
-  description:
-    "Himanshu Kumar’s AI engineering internship at OriServe, work at JV Micronics and open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
-};
+export const metadata = pageMetadata(
+  "/experience",
+  "Engineering Experience",
+  "Himanshu Kumar’s AI engineering internship at OriServe, work at JV Micronics and open source contributions to Nanocoder, Kokoro-FastAPI and Corsair.",
+);
 
 export default function ExperiencePage() {
   return (
@@ -22,6 +23,10 @@ export default function ExperiencePage() {
       </div>
 
       <ExperienceSection />
+      <nav aria-label="More about my work" className="mt-8 flex gap-5 text-[13px] text-[var(--muted)]">
+        <Link href="/resume" className="hover:text-[var(--foreground)]">Résumé →</Link>
+        <Link href="/stack" className="hover:text-[var(--foreground)]">Tech stack →</Link>
+      </nav>
     </div>
   );
 }

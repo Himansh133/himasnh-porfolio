@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -12,10 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const project = getProject(slug);
   if (!project) return {};
-  return {
-    title: project.title,
-    description: project.summary,
-  };
+  return pageMetadata(`/projects/${project.slug}`, project.title, project.summary);
 }
 
 function Section({ label, children }: { label: string; children: React.ReactNode }) {

@@ -1,11 +1,13 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ProjectList } from "@/components/projects-section";
 import { projects } from "@/lib/site";
 
-export const metadata = {
-  title: "Projects",
-  description: "Things Himanshu Kumar has built: AI agents, C++ systems and web tools.",
-};
+export const metadata = pageMetadata(
+  "/projects",
+  "Projects",
+  "Things Himanshu Kumar has built: AI agents, C++ systems and web tools.",
+);
 
 export default function ProjectsPage() {
   return (

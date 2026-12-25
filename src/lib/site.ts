@@ -69,6 +69,7 @@ export const site = {
   },
   social: {
     github: "https://github.com/Himansh133",
+    x: "https://x.com/Hmsh72136751",
     linkedin: "https://linkedin.com/in/himanshu-kumar-8686aa2a1",
     leetcode: "https://leetcode.com/u/UM00P4fvdz",
     codeforces: "https://codeforces.com/profile/himanshuCodes",

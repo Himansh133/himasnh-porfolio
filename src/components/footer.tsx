@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 const socials = [
   { label: "GitHub", href: site.social.github, path: siGithub.path },
-  { label: "X", href: undefined, path: siX.path },
+  { label: "X", href: site.social.x, path: siX.path },
   {
     label: "LinkedIn",
     href: site.social.linkedin,
@@ -39,9 +39,8 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  aria-disabled={!href || undefined}
-                  title={href ? label : "X profile unavailable"}
-                  className="group inline-flex size-11 aria-disabled:pointer-events-none aria-disabled:opacity-50 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-1"
+                  title={label}
+                  className="group inline-flex size-11 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-1"
                 >
                   <span className="inline-flex size-4 items-center justify-center rounded-[2px] bg-[var(--foreground)] text-[var(--background)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white">
                     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="size-3">

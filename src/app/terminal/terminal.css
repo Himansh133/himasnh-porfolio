@@ -1,0 +1,98 @@
+main:has(> .terminal-area:not([style*="display: none"])) + footer {
+  display: none;
+}
+
+.terminal-area {
+  padding-block: clamp(24px, 6dvh, 64px) 24px;
+}
+
+.terminal-window:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  color: #f0f3f9;
+  height: clamp(240px, calc(94dvh - 192px), 520px);
+  overflow: hidden;
+  border: 1px solid #ffffff40;
+  border-radius: 13px;
+  background: rgb(20 23 31 / 95%);
+  box-shadow: 0 12px 36px #0002, 0 2px 6px #0001;
+}
+
+.terminal-window[data-expanded="true"] {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  height: 100dvh;
+  border: none;
+  border-radius: 0;
+  background: #14171f;
+}
+
+.terminal-bar {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 42px;
+  background: linear-gradient(#383a43, #2b2d35);
+  border-bottom: 1px solid #0e1016;
+  color: #e0e2eb;
+  font: 600 13px system-ui, sans-serif;
+  user-select: none;
+}
+
+.terminal-controls {
+  position: absolute;
+  left: 9px;
+  display: flex;
+}
+
+.terminal-controls > * {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.terminal-controls span {
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  color: transparent;
+  font: bold 12px/13px Arial, sans-serif;
+}
+
+.terminal-controls:hover span, .terminal-controls:focus-within span {
+  color: #18181bbd;
+}
+
+.terminal-stream {
+  flex: 1;
+  padding: clamp(14px, 3vw, 24px);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  cursor: text;
+  font: 14px/1.6 Menlo, Monaco, Consolas, monospace;
+  scrollbar-color: #ffffff40 transparent;
+}
+
+.terminal-restore {
+  position: fixed;
+  bottom: max(32px, env(safe-area-inset-bottom));
+  right: max(20px, 50% - 286px);
+  cursor: pointer;
+}
+
+@media (max-width: 639px) {
+  .terminal-window:not([data-expanded="true"]) {
+    height: clamp(240px, calc(94dvh - 144px), 520px);
+  }
+}
+
+@media (max-width: 420px) {
+  .terminal-bar { justify-content: flex-end; padding-right: 14px; }
+  .terminal-controls > * { width: 32px; }
+}

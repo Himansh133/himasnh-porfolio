@@ -16,10 +16,10 @@ const assertDownloadLink = (source, label) => {
   assert.doesNotMatch(anchor[1], /\btarget\s*=/, "download link should not open a browsing context");
 };
 
-test("footer Resume link downloads the PDF instead of opening /resume", () => {
+test("footer links to the CLI and leaves résumé downloads to the résumé page and terminal", () => {
   const footer = read("src/components/footer.tsx");
-  assert.doesNotMatch(footer, /href:\s*["']\/resume["']/, "footer still links to the /resume page");
-  assertDownloadLink(footer, "Resume");
+  assert.match(footer, /href="\/terminal"/);
+  assert.doesNotMatch(footer, /himanshu_resume\.pdf|\/resume/);
 });
 
 test("resume page Download PDF button downloads the PDF without opening a tab", () => {

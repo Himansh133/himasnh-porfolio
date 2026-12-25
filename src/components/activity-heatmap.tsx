@@ -2,6 +2,8 @@
 
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ActivityCalendar, type Activity } from "react-activity-calendar";
+import { ExternalArrow } from "@/components/external-arrow";
+import { site } from "@/lib/site";
 import type { ActivityData } from "@/lib/activity";
 import { useTheme } from "@/components/theme-provider";
 
@@ -81,22 +83,35 @@ export function ActivityHeatmap({ data }: { data: ActivityData }) {
 
   return (
     <section id="activity">
-      <div className="mb-4 flex items-center gap-4 text-[13px]">
+      <div className="mb-3 flex flex-wrap items-center gap-x-3 sm:gap-x-4 text-[13px]">
         {TABS.map((t) => (
-          <button
-            key={t.id}
-            onClick={() => {
-              setPlatform(t.id);
-              setTip(null);
-            }}
-            className={`transition-colors ${
-              platform === t.id
-                ? "text-[var(--foreground)]"
-                : "text-[var(--muted-light)] hover:text-[var(--foreground)]"
-            }`}
-          >
-            {t.label}
-          </button>
+          <div key={t.id} className="flex items-center">
+            <button
+              aria-pressed={platform === t.id}
+              onClick={() => {
+                setPlatform(t.id);
+                setTip(null);
+              }}
+              className={`min-h-8 transition-colors ${
+                platform === t.id
+                  ? "text-[var(--foreground)]"
+                  : "text-[var(--muted-light)] hover:text-[var(--foreground)]"
+              }`}
+            >
+              {t.label}
+            </button>
+            {t.id !== "github" && (
+              <a
+                href={site.social[t.id]}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${t.label} profile in a new tab`}
+                className="group inline-flex h-8 w-6 items-center justify-center"
+              >
+                <ExternalArrow />
+              </a>
+            )}
+          </div>
         ))}
       </div>
 

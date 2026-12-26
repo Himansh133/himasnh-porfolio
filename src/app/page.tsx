@@ -70,7 +70,7 @@ export default function Home() {
             I&apos;m also an open source contributor and a final-year engineering student
             at JIIT Noida.
           </p>
-          <p className="max-w-[520px] text-[var(--muted)]">
+          <p className="max-w-[520px] text-[15px] text-[var(--muted)]">
             I like systems that are fast and can&apos;t lie to you.{" "}
             <em className="text-[var(--foreground)]">
               Deterministic where it matters, intelligent where it helps.

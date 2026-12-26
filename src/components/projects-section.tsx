@@ -11,7 +11,7 @@ export function primaryLink(project: Project) {
 
 export function ProjectList({ projects }: { projects: Project[] }) {
   return (
-    <div className="flex flex-col gap-10 text-[14px]">
+    <div className="flex flex-col gap-10">
       {projects.map((project) => {
         const link = primaryLink(project);
         return (
